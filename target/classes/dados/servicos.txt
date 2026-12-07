@@ -1,0 +1,6 @@
+id;descricao;valor;tipo;crmv_ou_valorTerceirizado
+1;Banho;50.00;INTERNO;CRMV-MG 1234
+2;Tosa;70.00;INTERNO;CRMV-MG 1234
+3;Consulta veterinária;120.00;INTERNO;CRMV-MG 5678
+4;Vacinação;90.00;INTERNO;CRMV-MG 5678
+5;Acupuntura;80.00;EXTERNO;40.00

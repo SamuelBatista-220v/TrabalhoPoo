@@ -1,0 +1,7 @@
+id;nome;especie;raca;nascimento;idCliente
+1;Rex;Cão;Labrador;10/03/2020;1
+2;Cat;Gato;gato;22/07/2021;2
+3;Piu;Pássaro;Calopsita;05/01/2023;3
+4;Nemo;Peixe;Palhaço;15/09/2024;4
+5;Thor;Cão;Labrador;30/11/2019;5
+6;Luna;Gato;Persa;12/04/2022;1
