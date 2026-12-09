@@ -2,15 +2,17 @@ package CONTROLLER;
 
 import MODEL.Cliente;
 import REPOSITORY.ClienteRepository;
+import REPOSITORY.Repository;
 
 import java.util.ArrayList;
 
 
+//emp 3 (agora usando Com Repository<Cliente> (desacoplado): para desaclopar)
 public class ClienteController {
 
-    private ClienteRepository repository;
+    private Repository<Cliente> repository;
 
-    public ClienteController(ClienteRepository repository) {
+    public ClienteController(Repository<Cliente> repository) {
         this.repository = repository;
     }
 

@@ -3,18 +3,30 @@ package CONTROLLER;
 import MODEL.Servico;
 import MODEL.ServicoExterno;
 import MODEL.ServicoInterno;
+import REPOSITORY.Repository;
 import REPOSITORY.ServicoRepository;
 
 import java.util.ArrayList;
 
 
 public class ServicoController {
+private Repository<Servico> repository;
 
+public ServicoController(Repository<Servico> repository) {
+    this.repository = repository;
+}
+
+
+
+    //emp 3
+/*
     private ServicoRepository repository;
 
     public ServicoController(ServicoRepository repository) {
         this.repository = repository;
     }
+
+ */
 
     public boolean remover(int id) {
         return repository.remover(id);

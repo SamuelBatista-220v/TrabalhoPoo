@@ -10,7 +10,8 @@ import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 
 
-public class ServicoPrestadoRepository {
+
+public class ServicoPrestadoRepository implements Repository<ServicoPrestado>{
 
     private ArrayList<ServicoPrestado> servicoPrestado;
 

@@ -11,9 +11,10 @@ import java.util.ArrayList;
 
  //Persistencia dos pets em memória (ArrayList).
 
-public class PetRepository {
+public class PetRepository implements Repository<Pet> {
 
     private ArrayList<Pet> pet;
+
 
     public PetRepository() {
         pet = new ArrayList<>();
@@ -26,6 +27,18 @@ public class PetRepository {
 
     public ArrayList<Pet> listar() {
         return pet;
+    }
+
+    //emp 3 (implementando por cuusa do contrato
+    @Override
+    public boolean alterar(int id, Pet novo) {
+        for (int i = 0; i < pet.size(); i++) {
+            if (pet.get(i).getId() == id) {
+                pet.set(i, novo);
+                return true;
+            }
+        }
+        return false;
     }
 
     public void adicionar(Pet pet) {

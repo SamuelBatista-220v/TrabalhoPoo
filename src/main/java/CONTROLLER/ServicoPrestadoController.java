@@ -5,6 +5,7 @@ import MODEL.Pet;
 import MODEL.Servico;
 import MODEL.ServicoPrestado;
 import REPOSITORY.PetRepository;
+import REPOSITORY.Repository;
 import REPOSITORY.ServicoRepository;
 import SERVICE.ServicoPrestadoService;
 
@@ -14,6 +15,19 @@ import java.util.ArrayList;
 
 public class ServicoPrestadoController {
 
+    private ServicoPrestadoService service;
+    private Repository<Pet> repositoryPet;
+    private Repository<Servico> repositoryServico;
+
+    public ServicoPrestadoController(ServicoPrestadoService service, Repository<Pet> repositoryPet, Repository<Servico> repositoryServico) {
+        this.service = service;
+        this.repositoryPet = repositoryPet;
+        this.repositoryServico = repositoryServico;
+    }
+
+
+    //emp 3
+/*
     private ServicoPrestadoService service;
     private PetRepository repositoryPet;
     private ServicoRepository repositoryServico;
@@ -25,6 +39,8 @@ public class ServicoPrestadoController {
         this.repositoryPet = repositoryPet;
         this.repositoryServico = repositoryServico;
     }
+
+ */
 
     public double maiorValorPorCliente(Cliente cliente) {
         return service.maiorValorPorCliente(cliente);

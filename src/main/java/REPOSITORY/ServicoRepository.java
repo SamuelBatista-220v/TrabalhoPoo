@@ -7,7 +7,7 @@ import MODEL.ServicoInterno;
 import java.util.ArrayList;
 
 
-public class ServicoRepository {
+public class ServicoRepository implements Repository<Servico> {
 
     private ArrayList<Servico> servico;
 
@@ -24,6 +24,18 @@ public class ServicoRepository {
 
     public ArrayList<Servico> listar() {
         return servico;
+    }
+
+    //emp 3 ( finalizando o contrato implements
+    @Override
+    public boolean alterar(int id, Servico novo) {
+        for (int i = 0; i < servico.size(); i++) {
+            if (servico.get(i).getId() == id) {
+                servico.set(i, novo);
+                return true;
+            }
+        }
+        return false;
     }
 
     public void adicionar(Servico servico) {

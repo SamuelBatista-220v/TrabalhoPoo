@@ -5,13 +5,24 @@ import MODEL.Especie;
 import MODEL.Pet;
 import REPOSITORY.ClienteRepository;
 import REPOSITORY.PetRepository;
+import REPOSITORY.Repository;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
 
 
 public class PetController {
+    private Repository<Pet> repository;
+    private Repository<Cliente> repositoryCliente;
 
+    public PetController(Repository<Pet> repository, Repository<Cliente> repositoryCliente) {
+        this.repository = repository;
+        this.repositoryCliente = repositoryCliente;
+    }
+
+
+    //emp 3
+    /*
     private PetRepository repository;
     private ClienteRepository repositoryCliente;
 
@@ -19,7 +30,7 @@ public class PetController {
         this.repository = repository;
         this.repositoryCliente = repositoryCliente;
     }
-
+*/
     public Pet buscar(int id) {
         return repository.buscarPorId(id);
     }
